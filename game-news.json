@@ -1,0 +1,101 @@
+[
+  {"id":"telecom-relief","date":"2021-09-16","headline":"Cabinet gives telecom companies a four-year pause on government dues","source":"https://pib.gov.in/PressReleasePage.aspx?PRID=1755086","impact":[
+    {"on":"Telecom","dir":"up","why":"Less cash goes out for four years, which helps Vodafone Idea most."},
+    {"on":"Banking","dir":"up","why":"Banks have lent to telecom companies, so the risk of bad loans falls."}]},
+  {"id":"auto-pli","date":"2021-09-16","headline":"Cabinet clears a Rs 26,058 crore incentive scheme for auto and drone makers","source":"https://ficci.in/public/storage/sector/Report/21913/news_wrap_sep16.pdf","impact":[
+    {"on":"Auto","dir":"up","why":"Makers of electric and advanced vehicles can earn incentives."},
+    {"on":"Metals","dir":"mixed","why":"More vehicle production can lift metal demand, but only slowly."}]},
+  {"id":"zee-sony","date":"2021-09-22","headline":"Zee and Sony Pictures India agree in principle to merge","source":"https://www.business-standard.com/amp/article/companies/top-headlines-vi-will-survive-says-ceo-zee-shares-surge-after-sony-deal-121092201008_1.html","impact":[
+    {"on":"ZEEL","dir":"up","why":"Investors expect a bigger company with fresh money."},
+    {"on":"SUNTV","dir":"up","why":"Other media shares can rise when one deal raises interest in the sector."}]},
+  {"id":"tata-ev","date":"2021-10-13","headline":"TPG to invest Rs 7,500 crore in Tata Motors' electric car business","source":"https://groww.in/blog/what-is-behind-tata-motors-share-price-rally","impact":[
+    {"on":"TATAMOTORS","dir":"up","why":"The deal brings cash and puts a high value on the electric car unit."},
+    {"on":"MARUTI","dir":"mixed","why":"The sector gets attention, but a rival is now better funded."}]},
+  {"id":"irctc-fee","date":"2021-10-29","headline":"Railways asks IRCTC to share half its booking fee, then drops the plan the same morning","source":"https://www.businesstoday.in/latest/economy/story/railway-ministry-withdraws-decision-of-50-sharing-of-convenience-fee-on-irctc-310797-2021-10-29","impact":[
+    {"on":"IRCTC","dir":"mixed","why":"The order would cut profit. Cancelling it brings back most of the value."}]},
+  {"id":"airtel-tariff","date":"2021-11-22","headline":"Bharti Airtel raises prepaid mobile prices","source":"https://www.business-standard.com/article/markets/bharti-airtel-surges-6-hits-new-high-on-tariff-hike-vodafone-idea-up-6-121112200195_1.html","impact":[
+    {"on":"Telecom","dir":"up","why":"Higher prices lift revenue per user, and rivals can raise prices too."},
+    {"on":"Consumer internet and travel","dir":"mixed","why":"Costlier data may slightly slow app use."}]},
+  {"id":"omicron","date":"2021-11-26","headline":"New Covid variant found in South Africa scares world markets","source":"https://www.equitymaster.com/indian-share-markets/11/26/2021/Bloodbath-on-Dalal-Street-6-Reasons-Why-Sensex-Slumped-1688-Points-Today","impact":[
+    {"on":"Pharma","dir":"up","why":"Demand for medicines may rise, and investors move to safer shares."},
+    {"on":"Auto","dir":"down","why":"Lockdowns would hurt vehicle sales and factories."},
+    {"on":"Metals","dir":"down","why":"Slower world growth means less demand for metals."},
+    {"on":"Banking","dir":"down","why":"Loan growth slows and bad loans can rise."},
+    {"on":"IRCTC","dir":"down","why":"Travel limits reduce train bookings."},
+    {"on":"CRUDEOIL","dir":"down","why":"Less travel means less fuel use."}]},
+  {"id":"vi-government","date":"2022-01-11","headline":"Vodafone Idea to turn dues into shares, making the government its largest owner","source":"https://informistmedia.com/india-stocks-reviewvodafone-idea-tanks-as-shr-dilution-spooks-street","impact":[
+    {"on":"IDEA","dir":"down","why":"New shares reduce what each existing share is worth."},
+    {"on":"BHARTIARTL","dir":"mixed","why":"A weak rival helps Airtel, but the rival is now less likely to shut down."}]},
+  {"id":"tech-selloff","date":"2022-01-24","headline":"Investors sell loss-making internet companies; Zomatao falls sharply","source":"https://trendlyne.com/posts/3898260/chart-of-the-week-the-a-z-of-zomatos-decline-in-2022","impact":[
+    {"on":"ZOMATAO","dir":"down","why":"When interest rates may rise, companies with profits far in the future lose appeal."},
+    {"on":"IT","dir":"down","why":"Technology shares often fall together, though IT companies make profits."}]},
+  {"id":"ukraine-tension","date":"2022-02-14","headline":"Russia-Ukraine tension and high US inflation hit world markets","source":"https://www.equitymaster.com/indian-share-markets/2/14/2022/4-Reasons-Why-Sensex-Crashed-1747-Points-Today","impact":[
+    {"on":"Banking","dir":"down","why":"Foreign investors sell large bank shares first when they fear risk."},
+    {"on":"Metals","dir":"down","why":"Investors leave shares that depend on world growth."},
+    {"on":"CRUDEOIL","dir":"up","why":"Russia is a large oil supplier, so supply is at risk."},
+    {"on":"GOLD","dir":"up","why":"Investors buy gold when they are afraid."}]},
+  {"id":"ukraine-war","date":"2022-02-24","headline":"Russia invades Ukraine; Brent crude crosses $100 a barrel","source":"https://www.business-standard.com/article/markets/market-live-sensex-nifty-indus-towers-vodafone-russia-ukraine-crisis-122022400178_1.html","impact":[
+    {"on":"CRUDEOIL","dir":"up","why":"Buyers fear losing Russian supply."},
+    {"on":"GOLD","dir":"up","why":"Gold is seen as a safe place for money."},
+    {"on":"SILVER","dir":"up","why":"Silver often follows gold."},
+    {"on":"ONGC","dir":"up","why":"ONGC sells the oil it produces at higher prices. A falling market can hide this at first."},
+    {"on":"Metals","dir":"up","why":"Russia exports aluminium and steel, so prices can rise after the first shock."},
+    {"on":"Auto","dir":"down","why":"Fuel and metal cost more, so demand and profit fall."},
+    {"on":"Banking","dir":"down","why":"Inflation and foreign selling hurt banks."},
+    {"on":"FMCG","dir":"down","why":"Edible oil and packaging become costlier."}]},
+  {"id":"hdfc-merger","date":"2022-04-04","headline":"HDFC Bank and HDFC announce a merger","source":"https://www.business-standard.com/article/companies/hdfc-hdfc-bank-combined-m-cap-topples-tcs-on-merger-announcement-122040400961_1.html","impact":[
+    {"on":"HDFCBANK","dir":"up","why":"The bank gains a large home loan business. The first excitement may fade."},
+    {"on":"ICICIBANK","dir":"mixed","why":"Interest in banks rises, but the main rival gets bigger."}]},
+  {"id":"infy-hdfc-results","date":"2022-04-18","headline":"Infosys and HDFC Bank results disappoint investors","source":"https://www.business-standard.com/amp/article/news-cm/sensex-tanks-1172-pts-nifty-ends-below-17-200-hdfc-bank-infy-drag-122041800790_1.html","impact":[
+    {"on":"IT","dir":"down","why":"Weak margins at Infosys raise doubts about other IT companies."},
+    {"on":"HDFCBANK","dir":"down","why":"Lending income grew more slowly than expected."},
+    {"on":"FMCG","dir":"up","why":"Some money moves into steadier shares."}]},
+  {"id":"rbi-hike","date":"2022-05-04","headline":"RBI raises the repo rate by 0.40% in a surprise meeting","source":"https://businesstoday.in/markets/top-story/story/sensex-crashes-over-1400-points-as-rbi-hikes-repo-rate-by-40-bps-to-440-332272-2022-05-04","impact":[
+    {"on":"Banking","dir":"down","why":"Loan demand may slow and bond values fall. Lending income can improve later."},
+    {"on":"Auto","dir":"down","why":"Car loans become costlier."},
+    {"on":"ZOMATAO","dir":"down","why":"Higher rates hurt companies that do not yet make profits."},
+    {"on":"IT","dir":"mixed","why":"IT companies earn abroad and have little debt."}]},
+  {"id":"steel-duty","date":"2022-05-23","headline":"Government puts a 15% export duty on most steel products","source":"https://www.business-standard.com/amp/article/markets/nifty-metal-index-plunges-7-tata-steel-tanks-14-hits-52-week-low-122052300194_1.html","impact":[
+    {"on":"TATASTEEL","dir":"down","why":"Exports earn less, and extra steel stays in India and lowers prices."},
+    {"on":"HINDALCO","dir":"mixed","why":"It makes aluminium, so the duty misses it, but the whole sector can fall."},
+    {"on":"Auto","dir":"up","why":"Cheaper steel lowers the cost of making vehicles."}]},
+  {"id":"zomatao-q4","date":"2022-05-24","headline":"Zomatao's quarterly revenue jumps while its loss widens","source":"https://www.businesstoday.in/amp/markets/company-stock/story/zomato-stock-zooms-18-percent-despite-rs-360-crore-loss-in-q4-334797-2022-05-24","impact":[
+    {"on":"ZOMATAO","dir":"up","why":"Investors care more about growth than the current loss."}]},
+  {"id":"zomatao-quick-commerce","date":"2022-06-27","headline":"Zomatao to buy a loss-making quick-delivery company for about Rs 4,447 crore in shares","source":"https://www.businesstoday.in/amp/markets/company-stock/story/zomato-stock-gains-4-as-firm-to-buy-additional-stake-in-blinkit-339273-2022-06-27","impact":[
+    {"on":"ZOMATAO","dir":"down","why":"New shares are issued, and the bought company adds more losses."}]},
+  {"id":"windfall-tax","date":"2022-07-01","headline":"New tax on crude production and fuel exports; gold import duty raised to 15%","source":"https://worldoil.com/news/2022/7/1/india-slaps-windfall-tax-on-fuel-exports-oil-production","impact":[
+    {"on":"Oil and gas","dir":"down","why":"ONGC pays tax on oil it produces, and Reliance pays tax on fuel it exports."},
+    {"on":"GOLD","dir":"up","why":"A higher import duty raises the price of gold in India."},
+    {"on":"CRUDEOIL","dir":"mixed","why":"World supply and demand set the crude price, not this tax."}]},
+  {"id":"zomatao-lockin","date":"2022-07-25","headline":"One-year lock-in on Zomatao's early investors ends","source":"https://www.deccanherald.com/business/zomato-tumbles-over-14-as-share-lock-in-period-comes-to-end-1129818.html","impact":[
+    {"on":"ZOMATAO","dir":"down","why":"Many more shares can now be sold, so supply rises."}]},
+  {"id":"zomatao-q1","date":"2022-08-02","headline":"Zomatao reports a smaller quarterly loss","source":"https://zee5.com/articles/tag/zomato-board-of-directors","impact":[
+    {"on":"ZOMATAO","dir":"up","why":"A smaller loss makes a future profit look more likely."}]},
+  {"id":"steel-duty-removed","date":"2022-11-21","headline":"Government removes the 15% export duty on steel","source":"https://www.business-standard.com/article/markets/tata-steel-hits-over-3-month-high-in-a-weak-market-stock-up-6-in-4-days-122120200402_1.html","impact":[
+    {"on":"TATASTEEL","dir":"up","why":"Exports earn more again."},
+    {"on":"Auto","dir":"down","why":"Steel may become costlier in India."}]},
+  {"id":"adani-report","date":"2023-01-25","headline":"US short seller Hindenburg accuses Adani Group of stock manipulation; the group denies it","source":"https://www.business-standard.com/markets/news/recap-five-key-events-that-shaped-equity-markets-in-fy23-123033100522_1.html","impact":[
+    {"on":"Banking","dir":"down","why":"Investors worry about bank loans to the group."},
+    {"on":"FMCG","dir":"up","why":"Money can move into steadier shares when the market is nervous."}]},
+  {"id":"budget-2023","date":"2023-02-01","headline":"Budget raises a duty on cigarettes by about 16%","source":"https://zeebiz.com/market-news/news-itc-share-price-cigarette-tax-rate-budget-2023-customs-duty-16-percent-smoking-to-become-costlier-explained-219965","impact":[
+    {"on":"ITC","dir":"mixed","why":"The tax hurts at first, but this duty is a small part of the total tax on cigarettes."},
+    {"on":"HINDUNILVR","dir":"mixed","why":"It sells no cigarettes, so the duty has no direct effect."}]},
+  {"id":"svb","date":"2023-03-13","headline":"Silicon Valley Bank fails in the US and bank shares fall worldwide","source":"https://www.home.saxo/en-sg/content/articles/macro/global-market-quick-take-europe-apr-3-2023-03042023","impact":[
+    {"on":"Banking","dir":"down","why":"Fear spreads to banks everywhere, even those with no link."},
+    {"on":"IT","dir":"down","why":"US banks are large customers of Indian IT companies."},
+    {"on":"GOLD","dir":"up","why":"Investors look for safety."},
+    {"on":"CRUDEOIL","dir":"down","why":"A banking crisis can slow the economy and reduce fuel use."}]},
+  {"id":"opec-cut","date":"2023-04-03","headline":"OPEC+ surprises markets with a cut in oil production","source":"https://www.business-standard.com/amp/markets/news/ongc-oil-india-surge-up-to-6-on-rise-in-oil-price-post-opec-output-cuts-123040300180_1.html","impact":[
+    {"on":"CRUDEOIL","dir":"up","why":"Less supply raises the price."},
+    {"on":"ONGC","dir":"up","why":"It sells crude at a higher price."},
+    {"on":"Auto","dir":"mixed","why":"Costlier fuel can hurt vehicle demand."}]},
+  {"id":"rbi-pause","date":"2023-04-06","headline":"RBI keeps the repo rate unchanged after a series of increases","source":"https://www.business-standard.com/amp/topic/crude-oil-price/page-40","impact":[
+    {"on":"Banking","dir":"up","why":"Loan demand is safer when rates stop rising."},
+    {"on":"Auto","dir":"up","why":"Vehicle loans stop getting costlier."}]},
+  {"id":"infy-guidance","date":"2023-04-17","headline":"Infosys gives its weakest growth forecast in six years","source":"https://www.business-standard.com/markets/news/it-selloff-snaps-markets-9-day-gaining-streak-123041700876_1.html","impact":[
+    {"on":"INFY","dir":"down","why":"Slower growth means lower future profit."},
+    {"on":"TCS","dir":"down","why":"It sells to similar customers, so investors expect the same problem."}]},
+  {"id":"zee-sebi","date":"2023-06-13","headline":"SEBI interim order bars two Zee leaders from key company posts; they challenge it","source":"https://business-standard.com/markets/news/zee-slips-6-as-sebi-bars-punit-goenka-chandra-from-holding-key-positions-123061300190_1.html","impact":[
+    {"on":"ZEEL","dir":"down","why":"The order creates doubt about the Sony merger."},
+    {"on":"SUNTV","dir":"mixed","why":"A troubled rival can help, but the order is not about Sun TV."}]}
+]
